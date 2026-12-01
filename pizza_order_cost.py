@@ -9,7 +9,6 @@
 # Calculate the delivery fee.
 # Sum up the total cost.
 # cost= base_cost+ toppings+ delivery_fee
-print('hello world')
 
 #prices
 small_price=8
@@ -36,6 +35,7 @@ else:
  raise SystemExit 
 
 #topping
+
 topping_cost=topping_price*topping
 
 # delivery fee
